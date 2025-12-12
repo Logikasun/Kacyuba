@@ -1,0 +1,90 @@
+/* --- Існуючі твої стилі --- */
+body {
+    font-family: sans-serif;
+    background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(169, 255, 89, 1) 100%);
+    margin: 0;
+    font-size: 20px;
+    color: rgb(76, 103, 51);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: rgb(76, 103, 51);
+    padding: 20px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-list li a:hover {
+    background-color: #a9ff59;
+    color: rgb(76, 103, 51);
+}
+
+header {
+    background-color: rgb(76, 103, 51);
+    padding: 25px;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    box-shadow: 0 3px 8px #57763e;
+    margin-bottom: 15px;
+}
+
+main {
+    padding: 0 20px 40px 20px;
+}
+
+footer {
+    background-color: #4c6733;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    border-top: 4px solid #2e3f21;
+}
+
+footer a {
+    color: white;
+}
+
+footer a:hover {
+    color: #c0ff9c;
+}
+
+/* --- Нові доповнення для покращення вигляду --- */
+main p {
+    background-color: #ffffffbd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(76, 103, 51, 0.15);
+}
+
+main h2 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: rgb(54, 79, 38);
+    font-size: 28px;
+    border-left: 5px solid rgb(76, 103, 51);
+    padding-left: 10px;
+}
